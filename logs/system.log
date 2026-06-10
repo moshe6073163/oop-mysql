@@ -1,0 +1,50 @@
+[INFO] | 2026-06-10 11:52:18,766 | GET /items, username query: moshe
+[INFO] | 2026-06-10 12:00:27,941 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:00:27,942 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:00:27,942 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:04:36,231 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:04:36,232 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:04:36,233 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:04:38,933 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:04:38,936 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:04:38,946 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:05:06,928 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:05:06,929 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:05:06,930 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:05:59,846 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:05:59,847 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:05:59,847 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:06:08,430 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:06:08,431 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:06:08,431 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:07:24,852 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:07:24,854 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:07:24,855 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:07:26,849 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:07:26,850 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:07:26,852 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:28:52,757 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:28:52,758 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:28:52,758 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:28:55,512 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:28:55,513 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:28:55,514 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:29:44,705 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:29:44,705 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:29:44,706 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:32:32,051 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:32:32,052 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:32:32,052 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:32:32,061 | get all students finish
+[INFO] | 2026-06-10 12:32:33,184 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:32:33,185 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:32:33,185 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:32:33,197 | get all students finish
+[INFO] | 2026-06-10 12:34:26,995 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:34:26,996 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:34:26,996 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:34:27,004 | get all students finish
+[INFO] | 2026-06-10 12:34:56,562 | package: mysql.connector.plugins
+[INFO] | 2026-06-10 12:34:56,562 | plugin_name: caching_sha2_password
+[INFO] | 2026-06-10 12:34:56,562 | AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+[INFO] | 2026-06-10 12:34:56,568 | get all students finish
