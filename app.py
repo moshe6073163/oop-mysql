@@ -8,8 +8,3 @@ app = FastAPI()
 app.include_router(items_router)
 app.include_router(users_router)
 
-db = DBManager()
-db = DBManager()
-
-student_repo = StudentsRepository(db)
-print(student_repo.get_all())
